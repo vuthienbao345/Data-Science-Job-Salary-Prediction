@@ -82,7 +82,7 @@ The table below compares the **Mean Squared Error (MSE), Mean Absolute Error (MA
 
 ```bash
 # Clone the Repository
-git clone https://github.com/YuITC/2024-DataScience-Salaries-Analysis.git
+git clone https://github.com/vuthienbao345/Data-Science-Job-Salary-Prediction.git
 cd 2024-DataScience-Salaries-Analysis
 
 # Install Dependencies
